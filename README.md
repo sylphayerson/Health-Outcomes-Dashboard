@@ -18,6 +18,8 @@ I built it as my final project for the Data Analysis course, and I'm using it to
 - **Rural patients drive the cost.** They make up 41% of total spending (₦2.09M) and have the highest average cost.
 - **Older rural patients stand out.** Rural patients aged 66+ account for ₦803K of that age group's ₦890K total.
 - **Arthritis is the most expensive per patient** at ₦66,020, which is 28% above the ₦51,382 average. Diabetes is the most common condition (20% of patients).
+- **Women improved more than men.** 32% of women improved versus 26% of men, even though average cost was almost identical.
+- **Worse outcomes cost more.** Patients who got worse cost about 13% more on average (₦54,941) than those who improved (₦48,562).
 
 ![Deeper Insights](02-deeper-insights.jpg)
 
