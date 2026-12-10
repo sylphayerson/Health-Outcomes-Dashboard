@@ -2,7 +2,7 @@
 
 An interactive **Power BI dashboard** that analyses 100 patient records (January – June 2025) to show how health outcomes and treatment costs differ across conditions, treatments, regions and age groups. All costs are in **Naira (₦)**.
 
-![Health Overview](images/01-health-overview.jpg)
+![Health Overview](01-health-overview.jpg)
 
 ## Business Questions
 
@@ -21,7 +21,7 @@ An interactive **Power BI dashboard** that analyses 100 patient records (January
 
 Navigation buttons and bookmarks sit at the top of every page, and the slicers stay in sync between pages 1 and 2.
 
-![Deeper Insights](images/02-deeper-insights.jpg)
+![Deeper Insights](02-deeper-insights.jpg)
 
 ## Key Insights
 
@@ -68,27 +68,6 @@ Navigation buttons and bookmarks sit at the top of every page, and the slicers s
 ## Tools
 
 Power BI Desktop · Power Query · DAX
-
-## Repository Structure
-
-```
-health-outcomes-dashboard/
-├── README.md
-├── Health_Outcomes_Dashboard.pbix
-├── data/
-│   ├── Health_Dataset.csv
-│   └── Health_Dataset_Cleaned.csv
-└── images/
-    ├── 01-health-overview.jpg
-    ├── 02-deeper-insights.jpg
-    └── 03-contact-me.jpg
-```
-
-## How to Open
-
-1. Download `Health_Outcomes_Dashboard.pbix` from this repository.
-2. Open it in **Power BI Desktop** (free for Windows).
-3. Use the slicers at the top and the navigation buttons to explore each page.
 
 ## About Me
 
