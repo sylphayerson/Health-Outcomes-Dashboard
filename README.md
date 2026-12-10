@@ -2,6 +2,20 @@
 
 An interactive Power BI dashboard that turns 100 patient records into clear answers: who gets better, what treatment costs, and where the money goes.
 
+## Table of Contents
+
+[About This Project](#about-this-project)
+
+[What the Data Shows](#what-the-data-shows)
+
+[Dashboard Pages](#dashboard-pages)
+
+[How I Built It](#how-i-built-it)
+
+[Tools Used](#tools-used)
+
+[Contact](#contact)
+
 ![Health Overview](01-health-overview.jpg)
 
 ## About this project
