@@ -1,79 +1,55 @@
 # Health Outcomes & Treatment Cost Dashboard
 
-An interactive **Power BI dashboard** that analyses 100 patient records (January – June 2025) to show how health outcomes and treatment costs differ across conditions, treatments, regions and age groups. All costs are in **Naira (₦)**.
+An interactive Power BI dashboard that turns 100 patient records into clear answers: who gets better, what treatment costs, and where the money goes.
 
 ![Health Overview](01-health-overview.jpg)
 
-## Business Questions
+## About this project
 
-- Which health conditions are most common, and which cost the most to treat?
-- How many patients improve, stay stable or get worse after treatment?
-- Which treatment types deliver the best outcomes, and are they worth the cost?
-- Do outcomes and costs differ by region, age group or gender?
+Hospital managers need to know which treatments work and where costs build up. This dashboard looks at patient records from January to June 2025 and shows how outcomes and treatment costs differ across health conditions, treatment types, regions and age groups. All costs are in Naira (₦).
 
-## Dashboard Pages
+I built it as my final project for the Data Analysis course, and I'm using it to show how I turn raw health data into decisions.
 
-| Page | What it shows |
-|---|---|
-| **1. Health Overview** | 5 KPI cards, 4 slicers (Region, Gender, Age Group, Health Condition) and 5 visuals: patients by condition, treatment outcomes, patients by age group, average cost by treatment type, total cost by region |
-| **2. Deeper Insights** | 3 visuals: improvement rate by treatment type, outcome mix by health condition, total cost by age group and region |
-| **3. Contact Me** | Professional profile and clickable contact buttons |
+## What the data shows
 
-Navigation buttons and bookmarks sit at the top of every page, and the slicers stay in sync between pages 1 and 2.
+- **Only 29% of patients improved.** Another 37% stayed stable, and 34% got worse.
+- **Monitoring works best (41% improved).** Lifestyle Change works least (14%) yet costs the most per patient, at ₦59,856.
+- **Outcomes vary sharply by condition.** Cancer has the best improvement rate (47%), while none of the 10 Hypertension patients improved.
+- **Rural patients drive the cost.** They make up 41% of total spending (₦2.09M) and have the highest average cost.
+- **Older rural patients stand out.** Rural patients aged 66+ account for ₦803K of that age group's ₦890K total.
+- **Arthritis is the most expensive per patient** at ₦66,020, which is 28% above the ₦51,382 average. Diabetes is the most common condition (20% of patients).
 
 ![Deeper Insights](02-deeper-insights.jpg)
 
-## Key Insights
+## Dashboard pages
 
-| # | Insight | Evidence |
-|---|---|---|
-| 1 | **Diabetes is the most common condition** | 20 of 100 patients (20%), ahead of Obesity and Cancer (17 each) |
-| 2 | **Cancer and Diabetes drive the highest total cost** | ₦871,349 and ₦871,099, about 17% of total spend each, even though Cancer has fewer patients |
-| 3 | **Arthritis is the most expensive per patient** | Average ₦66,020, which is 28% above the overall average of ₦51,382. Asthma is cheapest at ₦38,365 |
-| 4 | **Only 29% of patients improved** | 37% stayed stable and 34% worsened, so about one in three got worse |
-| 5 | **Monitoring has the best improvement rate (41%)** | Lifestyle Change has the lowest (14%) while costing the most per patient (₦59,856 vs ₦47,301 for Monitoring) |
-| 6 | **Outcomes vary sharply by condition** | Cancer has the best improvement rate (47%); no Hypertension patient improved (0 of 10); 55% of Asthma patients worsened |
-| 7 | **Children (0-17) are the largest patient group** | 29 patients (29%) and the highest total cost at ₦1.43M. Ages 36-50 have the highest average cost (₦62,287) |
-| 8 | **Rural patients account for the most cost** | 37 patients and ₦2.09M (41% of spend), with the highest average cost (₦56,536) |
-| 9 | **Gender is balanced, but women improve more** | 50 women and 50 men with near-identical average cost; 32% of women improved vs 26% of men |
-| 10 | **Worsened cases cost more** | Average ₦54,941 for patients who worsened vs ₦48,562 for those who improved (about 13% higher) |
-| 11 | **Older rural patients carry the cost of their age group** | Rural patients aged 66+ account for ₦803K of that group's ₦890K total (90%) |
-
-## Data
-
-| | |
+| Page | What you'll find |
 |---|---|
-| **Source** | `Health_Dataset.csv` (100 rows, 8 columns) |
-| **Period** | 1 January 2025 – 28 June 2025 |
-| **Fields** | Date, Health Condition, Age Group, Gender, Region, Treatment, Outcome, Treatment Cost |
+| Health Overview | KPI cards, 4 slicers and 5 charts |
+| Deeper Insights | Improvement rate by treatment, outcomes by condition, cost by age group and region |
+| Contact Me | Profile and contact buttons |
 
-### Data cleaning
+## How I built it
 
-1. Checked for missing values, duplicate rows and stray spaces: none found.
-2. Converted dates from `dd-mm-yy` text to proper dates (`yyyy-mm-dd`).
-3. Added a unique `Patient ID` for each record.
-4. Added a `Month Start` column for time-based analysis.
-5. Sorted the records by date and saved the result as `Health_Dataset_Cleaned.csv`.
+- Cleaned the data in Power Query: fixed the dates, added a patient ID and checked for missing values and duplicates.
+- Wrote DAX measures for improvement rate, average cost per patient and most common condition.
+- Added slicers, navigation buttons and bookmarks so the dashboard is easy to explore.
+- Used a navy and teal theme, with green, amber and red reserved for improved, stable and worsened outcomes.
 
-## DAX Measures
+## Tools used
 
-| Measure | Purpose |
-|---|---|
-| `Total Patients` | Number of patient records |
-| `Total Treatment Cost` | Sum of treatment cost (₦) |
-| `Avg Cost per Patient` | Average treatment cost (₦) |
-| `Improvement Rate` | Share of patients whose outcome was "Improved" |
-| `Most Common Condition` | Condition with the most patients in the current selection |
+Power BI · Power Query · DAX · Excel · GitHub
 
-## Tools
+To explore it yourself, download `Health_Outcomes_Dashboard.pbix` and open it in Power BI Desktop.
 
-Power BI Desktop · Power Query · DAX
+## Contact
 
-## About Me
-
-**Sylph Yawa Ayerson**: Business Administration and Health Science student with data analysis training (Tech Anchor Innovations), aiming for a management career in the health sector.
+**Sylph Yawa Ayerson**: Business Administration and Health Science student with data analysis training, aiming for a management career in the health sector.
 
 - Email: sylphyawaayerson004@gmail.com
 - Phone: +233 547975824
 - LinkedIn: [linkedin.com/in/sylph-yawa-ayerson](https://www.linkedin.com/in/sylph-yawa-ayerson)
 - GitHub: [github.com/sylphayerson](https://github.com/sylphayerson)
+
+![Contact Me](03-contact-me.jpg)
+
