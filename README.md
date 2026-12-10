@@ -2,7 +2,7 @@
 
 An interactive **Power BI dashboard** that analyses 100 patient records (January – June 2025) to show how health outcomes and treatment costs differ across conditions, treatments, regions and age groups. All costs are in **Naira (₦)**.
 
-![Health Overview](images/01-health-overview.png)
+![Health Overview](images/01-health-overview.jpg)
 
 ## Business Questions
 
@@ -21,7 +21,7 @@ An interactive **Power BI dashboard** that analyses 100 patient records (January
 
 Navigation buttons and bookmarks sit at the top of every page, and the slicers stay in sync between pages 1 and 2.
 
-![Deeper Insights](images/02-deeper-insights.png)
+![Deeper Insights](images/02-deeper-insights.jpg)
 
 ## Key Insights
 
